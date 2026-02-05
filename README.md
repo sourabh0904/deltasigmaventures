@@ -2,6 +2,10 @@
 
 A production-grade, extensible React CRUD application designed for managing user data. Built with React (Vite), CSS Variables (Premium Design), and Config-Driven Forms.
 
+#Deployed link:
+
+* https://deltasigmaventures.vercel.app/
+
 ## 🚀 Key Features
 
 *   **Config-Driven Architecture**: Add new fields by updating a single configuration file. No UI code changes needed.
