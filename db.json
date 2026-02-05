@@ -1,0 +1,39 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "firstName": "sourabh",
+      "lastName": "patidar",
+      "email": "patidarsourabh687@gmail.com",
+      "phone": "846-103-3880"
+    },
+    {
+      "id": "2",
+      "firstName": "harshit ",
+      "lastName": "patidar",
+      "email": "harshit@gmail.com",
+      "phone": "123-456-7890"
+    },
+    {
+      "id": "400a",
+      "firstName": "tarun",
+      "lastName": "patidar",
+      "email": "alex@test.com",
+      "phone": "123-123-1234"
+    },
+    {
+      "id": "f36a",
+      "firstName": "prajal",
+      "lastName": "patidar",
+      "email": "prajal@gmail.com",
+      "phone": "084-610-3388"
+    },
+    {
+      "id": "3c64",
+      "firstName": "Test",
+      "lastName": "User",
+      "email": "test@example.com",
+      "phone": "123-456-7890"
+    }
+  ]
+}
